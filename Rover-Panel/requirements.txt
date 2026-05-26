@@ -1,0 +1,13 @@
+# Core dependencies for Rover-Panel
+# Python 3.7+ required (Raspberry Pi compatible)
+
+opencv-python>=4.0.0
+numpy>=1.21.0
+pygame>=2.0.0
+requests>=2.20.0
+Flask>=2.0.0
+PyYAML>=5.0.0
+websocket-client>=1.0.0
+
+# System dependencies (apt install):
+# ffmpeg — video recording backend
