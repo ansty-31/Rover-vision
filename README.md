@@ -2,6 +2,11 @@
 
 基于双目视觉的水下机器人感知系统，集成**三维重建**、**目标识别**、**双目测距**和**视频录制**四大功能。
 
+# 获取代码
+```bash
+git clone --recursive https://github.com/ansty-31/Rover-vision.git
+```
+
 ## 项目结构
 
 ```
